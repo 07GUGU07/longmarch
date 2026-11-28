@@ -25,6 +25,18 @@ python -m http.server 8000
 
 > 不要直接双击 `index.html`。页面通过 `fetch` 读取 GeoJSON，`file://` 协议下会被浏览器拦截。
 
+## 推送到 GitHub（本目录已初始化 git）
+
+本目录已经是一个 `main` 分支的 git 仓库，并完成首次提交。先创建**空仓库**（不要勾选 Add README），然后：
+
+```bash
+cd longmarch-site
+git remote add origin https://github.com/你的用户名/仓库名.git
+git push -u origin main
+```
+
+推送后按下面的方式开启 Pages。
+
 ## 部署到 GitHub Pages
 
 ### 方式一：仓库根目录（最简单）
